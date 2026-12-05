@@ -89,3 +89,7 @@ An open-source cybersecurity tool that uses symbolic execution to automatically 
 Visualizes the email's server route and timestamps.
 2. [MXToolbox](https://mxtoolbox.com/SuperTool.aspx) <br>
 Checks email authentication, DNS records, mail servers, and reputation.
+
+## Resume Formats
+1. [One-column resume for software developers](https://github.com/sb2nov/resume/)
+2. [A simple, straight-forward resume template](https://github.com/jakegut/resume)
