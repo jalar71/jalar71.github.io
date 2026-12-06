@@ -8,6 +8,15 @@ image:
   path: /assets/img/pihole_promox/proxmox_pihole_thumbnail.png
 ---
 
+## Download the template first
+In order to create your container you need to download a template first. <br>
+Below is a screenshot of where to access the download button on Proxmox VE.
+![Template Download](/assets/img/pihole_promox/ct_template.png)
+
+**What is a proxmox LXC container?** <br>
+LXC stands for Linux Containers. <br>
+
+
 ## Create a Debian LXC Container
 Download the Debian 13 (Trixie) LXC template:
 - Select your Proxmox node.
@@ -15,7 +24,7 @@ Download the Debian 13 (Trixie) LXC template:
 - Click Templates.
 - Download the latest Debian 13 standard template.
 
-[image_screenshot]
+![Create CT](/assets/img/pihole_promox/create_ct.png)
 Create CT
 
 ## Configure Your Container
@@ -32,8 +41,10 @@ Create CT
 |IPv4| Always Static and within home network's range|
 | Gateway | your home router's address |
 
+![Initial Setup](/assets/img/pihole_promox/container_setup.png)
+
 ## Start Your Container after Creating it
-[image_screenshot]
+![Start Container](/assets/img/pihole_promox/start_the_container.png)
 Login with the same credentials as your Proxmox VE environment.
 
 Upgrade all packages and make sure the system is up to date before Pi-Hole installation.
