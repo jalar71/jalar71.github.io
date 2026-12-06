@@ -5,7 +5,7 @@ categories: [Notes, HowTo]
 tags: [notes, howto, proxmox, adblocking, pihole]  # TAG names should always be lowercase  
 mermaid: true  
 image: 
-  path: /assets/img/networking/DHCP.png
+  path: /assets/img/pihole_promox/proxmox_pihole_thumbnail.png
 ---
 
 ## Create a Debian LXC Container
