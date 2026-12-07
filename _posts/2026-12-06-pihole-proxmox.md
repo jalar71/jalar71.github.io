@@ -1,5 +1,5 @@
 ---
-title: HowTo | Install Pi-Hole on Proxmox as a LIX Container
+title: HowTo | Install Pi-Hole on Proxmox as an LXC
 date: 2026-12-06 12:12:00 -0400
 categories: [Notes, HowTo]
 tags: [notes, howto, proxmox, adblocking, pihole]  # TAG names should always be lowercase  
