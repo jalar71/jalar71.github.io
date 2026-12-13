@@ -41,7 +41,7 @@ A public search engine and cybersecurity platform that continuously scans and in
 6. [Shodan.io](https://www.shodan.io/)<br>
 Seach engine for internet connected devices. Such as servers, cameras, printers.
 ---
-## Learning Resources 📝
+## Educational Resources 🎓
 
 1. [TryHackMe](https://www.tryhackme.com/) <br>
 Learn Cyber Security
@@ -49,6 +49,10 @@ Learn Cyber Security
 Learn Python
 3. [PasteBin](https://pastebin.com/) <br>
 An online content-hosting service where users can store and share plain text, source code snippets, or error logs via a unique web link.
+4. [HTML Dog](https://www.htmldog.com/) <br>
+HTML, CSS, JavaScript Tutorials
+5. [FreeFormatter](https://www.freeformatter.com/) <br>
+Formats your HTML or code nicely [for example](https://www.freeformatter.com/html-formatter.html).
 
 ---
 ## Frameworks
