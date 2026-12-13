@@ -53,6 +53,8 @@ An online content-hosting service where users can store and share plain text, so
 HTML, CSS, JavaScript Tutorials
 5. [FreeFormatter](https://www.freeformatter.com/) <br>
 Formats your HTML or code nicely [for example](https://www.freeformatter.com/html-formatter.html).
+6. [W3 Markup Validator](https://validator.w3.org/) <br>
+Validates your webpages against contemporary markup language rules.
 
 ---
 ## Frameworks
