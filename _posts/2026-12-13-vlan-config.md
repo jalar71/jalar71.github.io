@@ -1,5 +1,5 @@
 ---
-title: VLANS
+title: HowTo | Configure a Cisco Switch with VLANs
 date: 2026-12-07 21:31:00 -0400
 categories: [Networking, Notes]
 tags: [notes, vlans, networking]  # TAG names should always be lowercase   
