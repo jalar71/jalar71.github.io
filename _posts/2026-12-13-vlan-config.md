@@ -2,10 +2,9 @@
 title: VLANS
 date: 2026-12-07 21:31:00 -0400
 categories: [Networking, Notes]
-tags: [notes, vlans, networking]  # TAG names should always be lowercase  
-mermaid: true  
+tags: [notes, vlans, networking]  # TAG names should always be lowercase   
 image: 
-  path: 
+  path: /assets/img/networking/vlans_config.png
 ---
 ## VLAN Creation Commands
 
@@ -213,7 +212,7 @@ R1(config-if)# no shut
 R1(config-if)# end
 ```
 
-[Packet Tracer File]()
+**Packet Tracer File**
 
 
 
