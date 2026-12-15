@@ -72,6 +72,10 @@ A knowledge graph of cyber defense and countermeasures.
 Developed by the DISARM Foundation, inspired by the MITRE ATT&CK framework which is used in cybersecurity. An open-source tool designed to help organizations identify, analyze, and counteract disinformation.
 7. [ENISA](https://www.enisa.europa.eu/about-enisa/who-we-are) <br>
 ENISA is the European Union Agency for Cybersecurity, the official EU agency dedicated to achieving a high common level of cybersecurity across European Member States and institutions.
+8. [NIST AI Risk Management Framework](https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence?trk=article-ssr-frontend-pulse_x-social-details_comments-action_comment-text&utm) <br>
+Helps organizations across any industry manage risks unique to or made worse by generative AI across its lifecycle
+9. [NIST NICE Framework](https://www.nist.gov/itl/applied-cybersecurity/nice/nice-framework-resource-center/about) <br>
+Describes cybersecurity work and what individuals and teams need to know and do to perform that work.
 
 ---
 ## Cool Websites 🌐
